@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm Yogesh B
 
-<!--
-**Yogesh-B1604/Yogesh-B1604** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Communication Engineering (ECE) Student
+💻 Passionate about Embedded Systems and C Programming
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 💡 Interested in **Embedded Systems & Microcontrollers**
+* 🔧 Hands-on experience with **PIC16F877A**
+* ⚡ Working with **UART, Timers, Interfacing**
+* 🧠 Strong foundation in **C Programming & Problem Solving**
+
+---
+
+## 🛠️ Skills
+
+* **Languages:** C, C++ (Basics)
+* **Core Areas:** Embedded C, Microcontrollers
+* **Concepts:** Data Structures (Basics), File Handling
+* **Protocols:** UART, I2C, SPI, CAN
+* **Hardware:** PIC16F877A
+
+---
+
+## 📌 Projects
+
+* 📒 **Contact Management System (C)**
+  → Menu-driven application using file handling
+
+* ⚡ **Embedded System Project (PIC16F877A)**
+  → Includes UART, timers, and interfacing
+
+*(More projects coming soon...)*
+
+---
+
+## 📫 Connect With Me
+
+* 📧 [yogeshkumar.b1604@gmail.com](mailto:yogeshkumar.b1604@gmail.com)
+* 💼 LinkedIn: https://www.linkedin.com/in/yogesh-b-93b77a2b1
+
+---
+
+## ⚡ Goal
+
+To build strong expertise in **Embedded Systems** and become a skilled software/embedded developer.
