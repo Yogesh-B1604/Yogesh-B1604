@@ -26,11 +26,17 @@
 
 ## 📌 Projects
 
-* 📒 **Contact Management System (C)**
-  → Menu-driven application using file handling
+* 🚗 **Car Black Box (Embedded C | PIC16F877A)**
+  → Vehicle event logging system with UART, EEPROM, RTC, CLCD, and password authentication.
 
-* ⚡ **Embedded System Project (PIC16F877A)**
-  → Includes UART, timers, and interfacing
+* 🍽️ **Microwave Oven Simulation (Embedded C | PIC16F877A)**
+  → Menu-driven microwave simulation featuring Micro, Grill, Convection modes, timer, and FSM.
+
+* 🖼️ **LSB Image Steganography (C)**
+  → Securely hides and extracts secret messages using LSB encoding and file handling.
+
+* 📒 **Contact Management System (C)**
+  → Menu-driven application for managing contacts using structures and file handling.
 
 *(More projects coming soon...)*
 
