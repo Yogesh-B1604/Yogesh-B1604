@@ -47,7 +47,7 @@
 
 ## 📫 Connect With Me
 
-* 📧 [yogeshkumar.b1604@gmail.com](mailto:yogeshkumar.b1604@gmail.com)
+* 📧 Email:  [yogeshkumar.b1604@gmail.com](mailto:yogeshkumar.b1604@gmail.com)
 * 💼 LinkedIn: https://www.linkedin.com/in/yogesh-b-93b77a2b1
 
 ---
