@@ -31,7 +31,10 @@
 
 * 🍽️ **Microwave Oven Simulation (Embedded C | PIC16F877A)**
   → Menu-driven microwave simulation featuring Micro, Grill, Convection modes, timer, and FSM.
-
+  
+* 🔍 **Inverted Search Engine (C | Data Structures)**
+  → Built a hash table-based inverted indexing system to efficiently search words across multiple text files using linked lists, file           handling, and dynamic memory allocation.
+  
 * 🖼️ **LSB Image Steganography (C)**
   → Securely hides and extracts secret messages using LSB encoding and file handling.
 
