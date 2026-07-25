@@ -38,6 +38,9 @@
 * 🖼️ **LSB Image Steganography (C)**
   → Securely hides and extracts secret messages using LSB encoding and file handling.
 
+* 🧮 **Arbitrary Precision Calculator (C | Data Structures)**
+  → Implemented an Arbitrary Precision Calculator using Doubly Linked Lists to perform addition, subtraction, multiplication, and division on integers of virtually unlimited size.
+
 * 📒 **Contact Management System (C)**
   → Menu-driven application for managing contacts using structures and file handling.
 
