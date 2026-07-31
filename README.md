@@ -35,12 +35,15 @@
 * 🔍 **Inverted Search Engine (C | Data Structures)**
   → Built a hash table-based inverted indexing system to efficiently search words across multiple text files using linked lists, file           handling, and dynamic memory allocation.
   
-* 🖼️ **LSB Image Steganography (C)**
+* 🖼️ **LSB Image Steganography (C | File Handling)**
   → Securely hides and extracts secret messages using LSB encoding and file handling.
 
 * 🧮 **Arbitrary Precision Calculator (C | Data Structures)**
   → Implemented an Arbitrary Precision Calculator using Doubly Linked Lists to perform addition, subtraction, multiplication, and division on integers of virtually unlimited size.
 
+* 🎵 **MP3 Tag Reader & Editor (C | File Handling)**
+  → Developed a command-line application to read and edit ID3v2 MP3 metadata using binary file parsing, big-endian conversion, and in-place frame updates.
+  
 * 📒 **Contact Management System (C)**
   → Menu-driven application for managing contacts using structures and file handling.
 
