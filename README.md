@@ -25,13 +25,12 @@
 ---
 
 ## 📌 Projects
+* 🖥️ **Mini Shell (C | Linux System Programming)**
+  → Built a Unix shell with command parsing, built-in/external command execution, process management, n-way piping, and signal handling using POSIX system calls.
 
 * 🚗 **Car Black Box (Embedded C | PIC16F877A)**
   → Vehicle event logging system with UART, EEPROM, RTC, CLCD, and password authentication.
 
-* 🍽️ **Microwave Oven Simulation (Embedded C | PIC16F877A)**
-  → Menu-driven microwave simulation featuring Micro, Grill, Convection modes, timer, and FSM.
-  
 * 🔍 **Inverted Search Engine (C | Data Structures)**
   → Built a hash table-based inverted indexing system to efficiently search words across multiple text files using linked lists, file           handling, and dynamic memory allocation.
   
@@ -43,6 +42,12 @@
 
 * 🎵 **MP3 Tag Reader & Editor (C | File Handling)**
   → Developed a command-line application to read and edit ID3v2 MP3 metadata using binary file parsing, big-endian conversion, and in-place frame updates.
+
+* 🔍 **Lexical Analyzer (C | Compiler Design)**
+  → Developed a C-based lexical analyzer to scan and classify C source-code tokens, with comment, literal, operator, preprocessor, and line-tracking support.
+
+* 🍽️ **Microwave Oven Simulation (Embedded C | PIC16F877A)**
+  → Menu-driven microwave simulation featuring Micro, Grill, Convection modes, timer, and FSM.
   
 * 📒 **Contact Management System (C)**
   → Menu-driven application for managing contacts using structures and file handling.
