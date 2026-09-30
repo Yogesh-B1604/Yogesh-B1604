@@ -16,9 +16,9 @@
 
 ## 🛠️ Skills
 
-* **Languages:** C, C++ (Basics)
+* **Languages:** C, C++ 
 * **Core Areas:** Embedded C, Microcontrollers
-* **Concepts:** Data Structures (Basics), File Handling
+* **Concepts:** Data Structures, File Handling
 * **Protocols:** UART, I2C, SPI, CAN
 * **Hardware:** PIC16F877A
 
